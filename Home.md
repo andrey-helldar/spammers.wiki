@@ -1,9 +1,3 @@
-# Spammers for Laravel 5.4+
-
-Simple package to prevent accessing of spammers to Laravel application.
-
-## Content
-
 * [Installation](installation)
 * [Documentation](documentation)
     * [Helpers Store](helpers-store)
